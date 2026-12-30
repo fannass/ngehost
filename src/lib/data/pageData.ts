@@ -15,7 +15,7 @@ export const Headerdata: HeaderItem[] = [
   { label: "Kontak", href: "/#contact" },
 ];
 
-const basePath = process.env.NODE_ENV === "production" ? "/crypto-nextjs" : "";
+const basePath = "";
 
 export const Companiesdata: { imgSrc: string }[] = [
   {

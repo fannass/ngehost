@@ -8,38 +8,38 @@ const Testimonials = () => {
 
   const testimonials = [
     {
-      name: "Rizky Pratama",
-      company: "Owner TokoKita.id",
+      name: "Bagas Prasetyo",
+      company: "Owner Batik Sekar Jogja",
       avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face",
-      content: "Pindah ke Ngehost adalah keputusan terbaik. Website kami jadi jauh lebih cepat dan support-nya super responsif. Uptime 99.9% benar-benar terasa!",
+      content: "Sejak pindah ke Ngehost, website katalog batik kami jauh lebih cepat dibuka dari HP pelanggan. Adminnya juga ramah dan fast respon waktu bantu setting domain.",
       rating: 5
     },
     {
-      name: "Sarah Wijaya",
-      company: "CEO Digital Agency",
+      name: "Ratna Kusumawardhani",
+      company: "Founder Kopi Merapi Roastery",
       avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face",
-      content: "Ngehost memberikan layanan hosting yang sangat stabil. Server SSD NVMe membuat website klien kami loading super cepat. Tim support juga sangat membantu.",
+      content: "Bikin website UMKM di Ngehost prosesnya gampang banget, desainnya rapi dan langsung nyambung ke WhatsApp. Pesanan dari luar kota jadi makin sering masuk.",
       rating: 5
     },
     {
-      name: "Ahmad Fauzi",
-      company: "Founder StartupTech",
+      name: "Hendra Wibowo",
+      company: "Pemilik Bakpia & Oleh-Oleh Pak Wiro",
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
-      content: "Sebagai startup, kami butuh hosting yang reliable dan affordable. Ngehost memberikan keduanya. Migrasi dari hosting lama juga gratis dan cepat.",
+      content: "Dulu website toko online sering lemot pas musim liburan. Setelah migrasi ke Ngehost, aksesnya lancar terus dan dibantu migrasi gratis sampai beres.",
       rating: 5
     },
     {
-      name: "Lisa Sari",
-      company: "E-commerce Owner",
+      name: "Dwi Rahayu Ningsih",
+      company: "Owner Kerajinan Kulit Manding",
       avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face",
-      content: "Toko online saya jadi lebih stabil setelah pindah ke Ngehost. SSL gratis dan backup harian membuat saya tenang. Harga juga sangat terjangkau.",
+      content: "Harganya masuk akal untuk pelaku UMKM, sudah dapat SSL gratis dan backup rutin. Sekarang jauh lebih tenang jualan online tanpa takut website down.",
       rating: 5
     },
     {
-      name: "Budi Santoso",
-      company: "Web Developer",
+      name: "Wahyu Nugroho",
+      company: "Freelance Web Developer, Sleman",
       avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face",
-      content: "Sebagai developer, saya sangat puas dengan performa server Ngehost. LiteSpeed dan SSD NVMe membuat website klien loading sangat cepat.",
+      content: "Buat proyek website klien, performa server Ngehost stabil banget. Loading cepat, konfigurasi simpel, dan tim support-nya enak diajak diskusi teknis.",
       rating: 5
     }
   ];

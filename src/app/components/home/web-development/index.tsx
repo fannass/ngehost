@@ -9,7 +9,7 @@ const WebDevelopment = () => {
       title: "Website Perusahaan",
       description: "Website profesional untuk perusahaan dengan desain modern dan fitur lengkap",
       features: ["Responsive Design", "SEO Optimized", "CMS Integration", "Contact Form"],
-      price: "Mulai dari 2.5jt",
+      price: "Mulai dari 5jt",
       color: "from-primary to-secondary"
     },
     {
@@ -17,15 +17,15 @@ const WebDevelopment = () => {
       title: "Website E-commerce",
       description: "Toko online lengkap dengan sistem pembayaran dan manajemen produk",
       features: ["Payment Gateway", "Product Management", "Order Tracking", "Admin Panel"],
-      price: "Mulai dari 5jt",
+      price: "Mulai dari 3jt",
       color: "from-secondary to-accent"
     },
     {
-      icon: "material-symbols:article",
-      title: "Website Berita/Blog",
-      description: "Platform berita atau blog dengan sistem manajemen konten yang mudah",
-      features: ["Content Management", "User Registration", "Comment System", "Social Sharing"],
-      price: "Mulai dari 1.5jt",
+      icon: "material-symbols:store",
+      title: "Website UMKM",
+      description: "Website profesional untuk UMKM agar bisnis mudah ditemukan dan makin dipercaya",
+      features: ["Desain Mobile Friendly", "Katalog Produk/Jasa", "Integrasi WhatsApp", "SEO Lokal & Google Maps"],
+      price: "Mulai dari 500rb",
       color: "from-accent to-primary"
     },
     {

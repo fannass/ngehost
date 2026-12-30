@@ -6,7 +6,7 @@ const Pricing = () => {
   const pricingPlans = [
     {
       name: "Starter Plan",
-      price: "25.000",
+      price: "49.000",
       period: "/bulan",
       description: "Cocok untuk website personal dan blog",
       features: [
@@ -24,7 +24,7 @@ const Pricing = () => {
     },
     {
       name: "Pro Plan",
-      price: "75.000",
+      price: "79.000",
       period: "/bulan",
       description: "Paling populer untuk bisnis kecil",
       features: [
@@ -43,7 +43,7 @@ const Pricing = () => {
     },
     {
       name: "Bisnis Plan",
-      price: "150.000",
+      price: "149.000",
       period: "/bulan",
       description: "Untuk bisnis besar dan e-commerce",
       features: [
